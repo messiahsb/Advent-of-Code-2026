@@ -14,8 +14,17 @@ def main():
     for i in top_three:
         output *=i
 
+    print("Top 3 Multiplied")
     print(output)
 
+    bottom_three = sorted(count, key=count.get, reverse=False)[:3]
+
+    output = 1
+    for i in bottom_three:
+        output *=i
+
+    print("Bottom 3 Multiplied")
+    print(output)
 
 
 main()
